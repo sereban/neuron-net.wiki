@@ -26,3 +26,5 @@ Sample launch:
     `Layout\Collection::TEACHER_VALUES => array(array(1,0), array(0,1)) //This is just a dummy values`
 
 `));`
+
+`$app->start();`
