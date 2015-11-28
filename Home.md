@@ -14,9 +14,7 @@ Sample launch:
 
 `$app->setNeuronCount(Factory::REACT, 2); //set here the number of neurons equal to number of teacher values`
 
-`
-$app->init(array(
-
+`$app->init(array(
      Layout\Collection::INITIAL_VALUES => array(
 
         array(0.12,0.212), //This is just a dummy values
@@ -26,7 +24,4 @@ $app->init(array(
     ),
 
     Layout\Collection::TEACHER_VALUES => array(array(1,0), array(0,1)) //This is just a dummy values
-
-
-));
-`
+));`
