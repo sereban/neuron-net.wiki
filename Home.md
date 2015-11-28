@@ -1,6 +1,5 @@
 Sample launch: 
-`
-namespace Sereban\NeuronNet;
+`namespace Sereban\NeuronNet;
 use Sereban\NeuronNet\Study\Image;
 
 require 'bootstrap.php';
@@ -17,5 +16,4 @@ $app->init(array(
         array(0.225,0.63) //This is just a dummy values
     ),
     Layout\Collection::TEACHER_VALUES => array(array(1,0), array(0,1)) //This is just a dummy values
-));
-`
+));`
